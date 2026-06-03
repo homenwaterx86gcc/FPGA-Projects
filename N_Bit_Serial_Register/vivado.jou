@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Jun  1 17:12:43 2026
+# Process ID         : 115240
+# Current directory  : /home/xaver/FPGA_Projects/N_Bit_Serial_Register
+# Command line       : vivado
+# Log file           : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/vivado.log
+# Journal file       : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/vivado.jou
+# Running On         : xaver-HP-ENVY-x360-Convertible-15-eu0xxx
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen 5 5500U with Radeon Graphics
+# CPU Frequency      : 1797.191 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16071 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18218 MB
+# Available Virtual  : 10230 MB
+#-----------------------------------------------------------
+start_gui
+create_project N_Bit_Serial_Register /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register -part xc7a35tcsg324-1
+file mkdir /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new
+close [ open /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv w ]
+add_files /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv
+update_compile_order -fileset sources_1

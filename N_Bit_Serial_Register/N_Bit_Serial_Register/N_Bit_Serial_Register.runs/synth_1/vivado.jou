@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Jun  3 14:48:23 2026
+# Process ID         : 28685
+# Current directory  : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.runs/synth_1
+# Command line       : vivado -log Top_Test.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Top_Test.tcl
+# Log file           : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.runs/synth_1/Top_Test.vds
+# Journal file       : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.runs/synth_1/vivado.jou
+# Running On         : xaver-HP-ENVY-x360-Convertible-15-eu0xxx
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen 5 5500U with Radeon Graphics
+# CPU Frequency      : 1403.233 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16071 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18218 MB
+# Available Virtual  : 8589 MB
+#-----------------------------------------------------------
+source Top_Test.tcl -notrace

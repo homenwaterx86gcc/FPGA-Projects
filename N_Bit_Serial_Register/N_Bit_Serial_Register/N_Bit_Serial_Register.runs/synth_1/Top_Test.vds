@@ -1,0 +1,280 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Jun  3 14:48:23 2026
+# Process ID         : 28685
+# Current directory  : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.runs/synth_1
+# Command line       : vivado -log Top_Test.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Top_Test.tcl
+# Log file           : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.runs/synth_1/Top_Test.vds
+# Journal file       : /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.runs/synth_1/vivado.jou
+# Running On         : xaver-HP-ENVY-x360-Convertible-15-eu0xxx
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : AMD Ryzen 5 5500U with Radeon Graphics
+# CPU Frequency      : 1403.233 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16071 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18218 MB
+# Available Virtual  : 8589 MB
+#-----------------------------------------------------------
+source Top_Test.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/utils_1/imports/synth_1/N_Bit_Serial_Register_Top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/utils_1/imports/synth_1/N_Bit_Serial_Register_Top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Top_Test -part xc7a35tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 28730
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2200.434 ; gain = 483.875 ; free physical = 160 ; free virtual = 7039
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Top_Test' [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/Top_Test.sv:34]
+INFO: [Synth 8-6157] synthesizing module 'N_Bit_Serial_Register_Top' [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:23]
+	Parameter N bound to: 8 - type: integer 
+	Parameter OUTPUT_DELAY_IN_SECONDS bound to: 1 - type: integer 
+	Parameter OUTPUT_HOLD_IN_SECONDS bound to: 2 - type: integer 
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:62]
+INFO: [Synth 8-6155] done synthesizing module 'N_Bit_Serial_Register_Top' (0#1) [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'Top_Test' (0#1) [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/Top_Test.sv:34]
+WARNING: [Synth 8-6014] Unused sequential element clock_counter_reg was removed.  [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:54]
+WARNING: [Synth 8-6014] Unused sequential element seconds_counter_reg was removed.  [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:55]
+WARNING: [Synth 8-6014] Unused sequential element ontime_counter_reg was removed.  [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:56]
+WARNING: [Synth 8-7137] Register clock_counter2_reg in module N_Bit_Serial_Register_Top has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:77]
+WARNING: [Synth 8-7137] Register seconds_counter2_reg in module N_Bit_Serial_Register_Top has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/sources_1/new/N_Bit_Serial_Register_Top.sv:80]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2285.402 ; gain = 568.844 ; free physical = 195 ; free virtual = 6962
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2300.246 ; gain = 583.688 ; free physical = 180 ; free virtual = 6947
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2300.246 ; gain = 583.688 ; free physical = 180 ; free virtual = 6947
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2300.246 ; gain = 0.000 ; free physical = 180 ; free virtual = 6947
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/constrs_1/new/constraints.xdc]
+Finished Parsing XDC File [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/constrs_1/new/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/constrs_1/new/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Top_Test_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Top_Test_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2400.984 ; gain = 0.000 ; free physical = 167 ; free virtual = 6935
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2401.020 ; gain = 0.000 ; free physical = 167 ; free virtual = 6935
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2401.020 ; gain = 684.461 ; free physical = 185 ; free virtual = 6954
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2408.988 ; gain = 692.430 ; free physical = 185 ; free virtual = 6954
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2408.988 ; gain = 692.430 ; free physical = 185 ; free virtual = 6954
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+CRITICAL WARNING: [Synth 8-6895] The reference checkpoint /home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.srcs/utils_1/imports/synth_1/N_Bit_Serial_Register_Top.dcp is not suitable for use with incremental synthesis for this design. Please regenerate the checkpoint for this design with -incremental_synth switch in the same Vivado session that synth_design has been run. Synthesis will continue with the default flow
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2408.988 ; gain = 692.430 ; free physical = 184 ; free virtual = 6953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2408.988 ; gain = 692.430 ; free physical = 184 ; free virtual = 6953
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'curr_state_reg' in module 'N_Bit_Serial_Register_Top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                COUNTING |                                0 |                               00
+                  LED_ON |                                1 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'curr_state_reg' using encoding 'sequential' in module 'N_Bit_Serial_Register_Top'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2408.988 ; gain = 692.430 ; free physical = 184 ; free virtual = 6953
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : 
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   27 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    1 Bit       Adders := 1     
++---Registers : 
+	               28 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input   27 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2408.988 ; gain = 692.430 ; free physical = 164 ; free virtual = 6938
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2470.988 ; gain = 754.430 ; free physical = 172 ; free virtual = 6876
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2491.020 ; gain = 774.461 ; free physical = 157 ; free virtual = 6861
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2502.043 ; gain = 785.484 ; free physical = 149 ; free virtual = 6853
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.855 ; gain = 952.297 ; free physical = 162 ; free virtual = 6765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.855 ; gain = 952.297 ; free physical = 162 ; free virtual = 6765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.855 ; gain = 952.297 ; free physical = 162 ; free virtual = 6765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.855 ; gain = 952.297 ; free physical = 162 ; free virtual = 6765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.855 ; gain = 952.297 ; free physical = 162 ; free virtual = 6765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.855 ; gain = 952.297 ; free physical = 162 ; free virtual = 6765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     7|
+|3     |LUT2   |     1|
+|4     |LUT3   |     2|
+|5     |LUT4   |     2|
+|6     |LUT5   |     8|
+|7     |LUT6   |     2|
+|8     |FDRE   |    33|
+|9     |IBUF   |     1|
+|10    |OBUF   |     1|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.855 ; gain = 952.297 ; free physical = 162 ; free virtual = 6765
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 1 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 2668.855 ; gain = 851.523 ; free physical = 163 ; free virtual = 6766
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2668.863 ; gain = 952.297 ; free physical = 164 ; free virtual = 6766
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2668.863 ; gain = 0.000 ; free physical = 164 ; free virtual = 6766
+INFO: [Netlist 29-17] Analyzing 7 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2724.883 ; gain = 0.000 ; free physical = 323 ; free virtual = 6925
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 3400fee9
+INFO: [Common 17-83] Releasing license: Synthesis
+25 Infos, 5 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:31 ; elapsed = 00:00:29 . Memory (MB): peak = 2724.918 ; gain = 1150.508 ; free physical = 327 ; free virtual = 6929
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1880.388; main = 1805.654; forked = 280.999
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3497.348; main = 2724.887; forked = 995.301
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2748.895 ; gain = 0.000 ; free physical = 327 ; free virtual = 6929
+INFO: [Common 17-1381] The checkpoint '/home/xaver/FPGA_Projects/N_Bit_Serial_Register/N_Bit_Serial_Register/N_Bit_Serial_Register.runs/synth_1/Top_Test.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Top_Test_utilization_synth.rpt -pb Top_Test_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Jun  3 14:48:57 2026...
